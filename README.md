@@ -28,38 +28,14 @@
 - 📫 [lucy920815@gmail.com](mailto:lucy920815@gmail.com)
 
 </td>
-<td width="50%" align="center">
-
-<img src="https://streak-stats.demolab.com?user=myfunnyhome&hide_border=true&ring=30a14e&fire=F0997B&currStreakLabel=30a14e" />
-
-</td>
 </tr>
 </table>
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=myfunnyhome&show_icons=true&hide_border=true&title_color=30a14e&icon_color=30a14e" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myfunnyhome&layout=compact&hide_border=true&title_color=30a14e" />
-</div>
-
-<!-- 잔디(기여) 그래프 -->
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=myfunnyhome&bg_color=ffffff&color=216e39&line=40c463&point=30a14e&area=true&area_color=9be9a8&hide_border=true" width="100%" />
-</div>
-
-<!-- 🎨 내 그림 넣기 (선택): 저장소에 그림/GIF를 올리고 파일 이름을 바꿔 주석을 풀어 주세요
-<div align="center">
-<img src="./my-drawing.gif" width="300" />
-</div>
--->
 
 <br/>
 
 <div align="center">
 
 ### 🛠 Tech stack
-
-<!-- 아이콘: Skill Icons (github.com/tandpfun/skill-icons, skillicons.dev) -->
-<!-- Skill Icons에 없는 것만 shields.io + Simple Icons 공식 로고 배지 (github.com/Ileriayo/markdown-badges 방식) -->
 
 **Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
@@ -81,17 +57,6 @@
 
 **Testing**<br/>
 <img src="https://skillicons.dev/icons?i=jest" />
-
-**AI Tools**<br/>
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)
-![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white)
-
-**Creative AI**<br/>
-![Higgsfield](https://img.shields.io/badge/Higgsfield-111111?style=for-the-badge)
-![Suno](https://img.shields.io/badge/Suno-000000?style=for-the-badge&logo=suno&logoColor=white)
 
 **E-commerce**<br/>
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
