@@ -1,5 +1,3 @@
-<!-- myfunnyhome · GitHub 스타일 -->
-
 <div align="center">
 
 <h1>👋 Hi, I'm myfunnyhome</h1>
@@ -7,8 +5,6 @@
 <img src="https://komarev.com/ghpvc/?username=myfunnyhome&color=30a14e&style=flat-square&label=Profile+views" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&color=30a14e&center=true&vCenter=true&width=480&lines=Shopify+Freelance+Developer;Full-stack+Developer;Website+inquiries+welcome!" />
-
-<p>4년 이상의 Shopify 개발 경험을 기반으로<br/>프론트엔드부터 백엔드, 인프라 배포, AI 기능 구현까지 경험한 풀스택 개발자입니다.</p>
 
 </div>
 
@@ -19,11 +15,6 @@
 <td width="50%" valign="top">
 
 ### 🙋 About me
-- 💼 현재 **Shopify 프리랜서 개발자**
-- 🌐 웹사이트 제작 **문의 환영!**
-- 🌱 확장 중: Python, FastAPI
-- 🤖 관심: LLM API, RAG, AI Agent, LangGraph, MCP
-- 🎨 취미: 애니 그리기, 노래 부르기
 - 🏠 [lucypark.art](https://lucypark.art)
 - 📫 [lucy920815@gmail.com](mailto:lucy920815@gmail.com)
 
